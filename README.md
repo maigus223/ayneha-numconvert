@@ -1,4 +1,4 @@
-# AYNEHA NumConvert - Application Android (Kotlin + Jetpack Compose) - version 1.3.0
+# AYNEHA NumConvert - Application Android (Kotlin + Jetpack Compose) - version 1.4.0
 
 Application native Android reproduisant le convertisseur de chiffres entre six
 systèmes : AYNEHA, N'ko, Adlam, Dogon NÈNÈ, Arabe et Français, avec le même thème (noir profond / or / cyan) que la
@@ -26,7 +26,7 @@ version web, et une icône « i » sur l'accueil qui ouvre la page Confidentiali
 - **Écran Confidentialité** : accessible via l'icône « i », texte rédigé pour
   cette application précise, terminé par la mention demandée
   (`Développé par MAIGUS : gwokmt2q@duck.com`).
-- **Police AYNEHA** : embarquée directement dans l'app (`res/font/ayneha_pro.ttf`, police de transition qui contient l'ancienne plage et le bloc plan 16),
+- **Police AYNEHA** : embarquée directement dans l'app (`res/font/ayneha_pro.ttf`, police Ayneha Pro 4.0, bloc plan 16 U+10FF7C-U+10FFDD),
   aucune connexion requise pour l'afficher.
 - **Polices Arabe / N'ko / titre** : via le système de polices téléchargeables
   de Google (Jetpack Compose + Google Play Services) - se téléchargent une

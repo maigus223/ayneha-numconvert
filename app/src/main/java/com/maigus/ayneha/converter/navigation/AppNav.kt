@@ -7,7 +7,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.maigus.ayneha.converter.ui.screens.HomeScreen
+import com.maigus.ayneha.converter.ui.screens.OngletsScreen
 import com.maigus.ayneha.converter.ui.screens.PrivacyScreen
 
 private const val ROUTE_HOME = "home"
@@ -19,7 +19,7 @@ fun AppNavHost() {
 
     NavHost(navController = navController, startDestination = ROUTE_HOME) {
         composable(ROUTE_HOME) {
-            HomeScreen(onOpenPrivacy = { navController.navigate(ROUTE_PRIVACY) })
+            OngletsScreen(onOpenPrivacy = { navController.navigate(ROUTE_PRIVACY) })
         }
         composable(ROUTE_PRIVACY) {
             PrivacyScreen(onBack = { navController.popBackStack() })

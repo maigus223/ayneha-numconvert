@@ -2,4 +2,6 @@
 <!-- Mise à jour depuis ayneha.org : seul le dossier cacheDir/maj (APK téléchargé) est partagé. -->
 <paths>
     <cache-path name="maj" path="maj/" />
+    <!-- Partage en image de la page « En lettres » (1.4.0) -->
+    <cache-path name="partage" path="partage/" />
 </paths>
